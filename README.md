@@ -34,7 +34,7 @@
 </div>
 
 最近活跃时间:  
-[![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Guest-Liang&utcOffset=1)](https://github.com/Guest-Liang)
+[![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Guest-Liang&utcOffset=8)](https://github.com/Guest-Liang)
 
 **Guest-Liang/Guest-Liang** is a ✨ _special_ ✨ repository because the `README.md` (this file) appears on my GitHub profile.
 
